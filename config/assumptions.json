@@ -1,0 +1,45 @@
+{
+  "currency": "EUR",
+  "unit": "millions",
+  "base_revenue": 100.0,
+  "revenue_growth_rates": [0.12, 0.10, 0.08, 0.06, 0.05],
+  "operating_cost_pct": 0.78,
+  "tax_rate": 0.25,
+  "da_pct": 0.04,
+  "capex_pct": 0.05,
+  "nwc_pct_of_revenue": 0.10,
+  "risk_free_rate": 0.03,
+  "beta": 1.15,
+  "equity_risk_premium": 0.055,
+  "pre_tax_cost_of_debt": 0.05,
+  "equity_weight": 0.70,
+  "debt_weight": 0.30,
+  "terminal_growth_rate": 0.02,
+  "total_debt": 85.0,
+  "cash_and_equivalents": 25.0,
+  "diluted_shares_millions": 20.0,
+  "scenarios": {
+    "bear": {
+      "growth_delta": -0.03,
+      "operating_cost_pct_delta": 0.03,
+      "wacc_delta": 0.01,
+      "terminal_growth_delta": -0.005
+    },
+    "base": {
+      "growth_delta": 0.0,
+      "operating_cost_pct_delta": 0.0,
+      "wacc_delta": 0.0,
+      "terminal_growth_delta": 0.0
+    },
+    "bull": {
+      "growth_delta": 0.03,
+      "operating_cost_pct_delta": -0.02,
+      "wacc_delta": -0.01,
+      "terminal_growth_delta": 0.005
+    }
+  },
+  "sensitivity": {
+    "wacc_steps": [-0.01, -0.005, 0.0, 0.005, 0.01],
+    "terminal_growth_steps": [-0.01, -0.005, 0.0, 0.005, 0.01]
+  }
+}

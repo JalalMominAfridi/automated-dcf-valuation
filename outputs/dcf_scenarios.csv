@@ -1,0 +1,4 @@
+scenario,wacc,terminal_growth_rate,pv_explicit_fcff,pv_terminal_value,tv_share_of_ev,enterprise_value,net_debt,equity_value,implied_share_price
+bear,0.086525,0.015,59.923,157.3936,0.7243,217.3166,60.0,157.3166,7.8658
+base,0.076525,0.02,77.3341,277.6831,0.7822,355.0172,60.0,295.0172,14.7509
+bull,0.066525,0.025,93.7285,493.8667,0.8405,587.5952,60.0,527.5952,26.3798
